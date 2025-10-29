@@ -1,0 +1,98 @@
+:root {
+  --bg: #0d1117;
+  --card-bg: #161b22;
+  --text: #ffffff;
+  --accent: #6ee7ff;
+}
+
+body.light {
+  --bg: #f7f7f7;
+  --card-bg: #ffffff;
+  --text: #111111;
+  --accent: #007acc;
+}
+
+body {
+  font-family: system-ui, sans-serif;
+  background: var(--bg);
+  color: var(--text);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  margin: 0;
+  transition: background 0.3s ease, color 0.3s ease;
+}
+
+.container {
+  max-width: 650px;
+  text-align: center;
+}
+
+header {
+  margin-bottom: 1rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.controls button {
+  margin-left: 0.5rem;
+  background: var(--card-bg);
+  color: var(--text);
+  border: 1px solid var(--accent);
+  border-radius: 8px;
+  padding: 0.4rem 0.8rem;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.controls button:hover {
+  background: var(--accent);
+  color: var(--bg);
+}
+
+.card {
+  background: var(--card-bg);
+  padding: 2rem;
+  border-radius: 1rem;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.3);
+  cursor: pointer;
+  transition: transform 0.2s ease;
+}
+
+.card:hover {
+  transform: scale(1.02);
+}
+
+.setup {
+  font-size: 1.3rem;
+  margin-bottom: 1rem;
+}
+
+.punchline {
+  font-size: 1.2rem;
+  color: var(--accent);
+}
+
+.hidden {
+  display: none;
+}
+
+.hint {
+  margin-top: 1rem;
+  font-size: 0.9rem;
+  opacity: 0.8;
+}
+
+/* 🔥 Fade Animation */
+.fade {
+  opacity: 0;
+  transform: translateY(10px);
+  transition: opacity 0.4s ease, transform 0.4s ease;
+}
+
+.fade-in {
+  opacity: 1;
+  transform: translateY(0);
+}

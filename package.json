@@ -1,0 +1,19 @@
+{
+  "name": "random-jokes",
+  "version": "1.0.0",
+  "description": "Full-stack Random Jokes App using Node.js, Express, and SQLite",
+  "main": "server.js",
+  "type": "module",
+  "scripts": {
+    "seed": "node seed.js",
+    "start": "node server.js",
+    "dev": "node --watch server.js",
+    "reset": "rm -f jokes.db && npm run seed"
+  },
+  "dependencies": {
+    "better-sqlite3": "^9.5.0",
+    "express": "^4.19.2",
+    "node-fetch": "^3.3.2"
+  },
+  "license": "MIT"
+}

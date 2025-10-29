@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Random Jokes App</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="container">
+      <header>
+        <h1>😂 Random Jokes</h1>
+        <div class="controls">
+          <button id="themeToggle">🌗 Toggle Theme</button>
+          <button id="nextBtn">Next Joke ➡️</button>
+        </div>
+      </header>
+
+      <div id="card" class="card">
+        <p id="setup" class="setup fade">Loading...</p>
+        <p id="punchline" class="punchline hidden fade"></p>
+        <p class="hint">
+          Click to reveal the punchline, or press N for next joke.
+        </p>
+      </div>
+    </main>
+    <script src="app.js" defer></script>
+  </body>
+</html>
